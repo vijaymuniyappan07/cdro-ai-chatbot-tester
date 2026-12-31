@@ -14,7 +14,7 @@ public class OrderCalculator {
             throw new IllegalArgumentException("quantity and price must not be negative");
         }
         BigDecimal total = unitPrice.multiply(BigDecimal.valueOf(quantity));
-        if (quantity >= BULK_QUANTITY) {
+        if (quantity > BULK_QUANTITY) {
             total = total.multiply(BULK_RATE);
         }
         return total.setScale(2, RoundingMode.HALF_UP);
