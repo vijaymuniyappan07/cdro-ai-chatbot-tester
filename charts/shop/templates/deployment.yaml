@@ -29,7 +29,7 @@ spec:
           readinessProbe:
             httpGet:
               path: /health
-              port: http
+              port: 8080
             periodSeconds: 5
           resources:
             requests:
