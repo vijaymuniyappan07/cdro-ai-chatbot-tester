@@ -32,7 +32,7 @@ def build_index(config):
 
 
 def available(on_hand, reserved):
-    return max(on_hand - reserved, 0)
+    return on_hand - reserved
 
 
 def health(index):
