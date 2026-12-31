@@ -37,7 +37,7 @@ spec:
               memory: {{ .Values.resources.requests.memory }}
             limits:
               cpu: {{ .Values.resources.limits.cpu }}
-              memory: {{ .Values.resources.limits.memory }}
+              memory: {{ .Values.resources.limit.memory }}
           volumeMounts:
             - name: code
               mountPath: /app
