@@ -7,7 +7,8 @@ final class ResponseWriter {
     private ResponseWriter() {
     }
 
-    static String total(int quantity, BigDecimal total) {
-        return "{\"quantity\":" + quantity + ",\"total\":\"" + total.toPlainString() + "\"}";
+    static String total(int quantity, BigDecimal total, String currency) {
+        return "{\"quantity\":" + quantity + ",\"total\":\"" + total.toPlainString()
+                + "\",\"currency\":\"" + currency + "\"}";
     }
 }
