@@ -1,0 +1,16 @@
+replicaCount: 1
+
+image:
+  repository: python
+  tag: 3.12-alpine
+
+service:
+  port: 8081
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 50m
+    memory: 64Mi

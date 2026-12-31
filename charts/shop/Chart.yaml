@@ -1,0 +1,5 @@
+apiVersion: v2
+name: shop
+description: Stock service for the shop
+version: 0.1.0
+appVersion: "1.0.0"
